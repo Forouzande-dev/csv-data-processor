@@ -38,7 +38,7 @@ statistics, and generates a report.
 2. Run:
    python csv_processor.py
    
-3.The program reads the CSV file and generates a sales report.
+3. The program reads the CSV file and generates a sales report.
 
 
 # Purpose
